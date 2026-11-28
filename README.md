@@ -190,7 +190,7 @@ cd FinalProject
 | `GUI_Dashboard/backend/database.py` | Database connections |
 | `GUI_Dashboard/backend/kafka_consumer.py` | Kafka reader |
 | `README_LINUX.md` | Detailed Linux guide |
-| `SETUP.md` | Detailed installation guide |
+| `docs/SETUP.md` | Detailed installation guide |
 | `RUN.md` | Running guide |
 
 ---
@@ -198,7 +198,7 @@ cd FinalProject
 ## 🔗 Important Links
 
 - 📖 [Installation Guide](docs/SETUP.md)
-- ▶️ [Running Guide](RUN.md)
+- ▶️ [Running Guide](docs/RUN.md)
 - 🐧 [Linux Guide](README_LINUX.md)
 - 📋 [Changes Summary](LINUX_MODIFICATIONS_SUMMARY.md)
 - ✅ [Completion Status](COMPLETED_LINUX_MIGRATION.md)
