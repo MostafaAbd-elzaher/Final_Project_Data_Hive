@@ -164,13 +164,13 @@ git clone https://github.com/MostafaAbd-elzaher/Final_Project_Data_Hive.git
 cd FinalProject
 
 # 2. Verify compatibility
-./verify_linux_compatibility.sh
+./scripts/verify_linux_compatibility.sh
 
 # 3. Interactive quick start
-./QUICK_START_LINUX.sh
+./scripts/QUICK_START_LINUX.sh
 
 # Or manual start:
-./start_system.sh
+./scripts/start_system.sh
 
 # 4. Access services
 # Grafana: http://localhost:3001 (admin/admin)
