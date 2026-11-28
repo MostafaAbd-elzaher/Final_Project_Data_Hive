@@ -30,7 +30,7 @@ RUN mkdir -p /app/data/checkpoints \
 COPY Consumer/ ./Consumer/
 
 # Copy entrypoint script
-COPY docker-entrypoint-consumer.sh /entrypoint.sh
+COPY scripts/docker-entrypoint-consumer.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
 
 # Set environment variables

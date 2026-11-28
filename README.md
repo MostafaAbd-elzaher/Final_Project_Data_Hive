@@ -197,7 +197,7 @@ cd FinalProject
 
 ## 🔗 Important Links
 
-- 📖 [Installation Guide](SETUP.md)
+- 📖 [Installation Guide](docs/SETUP.md)
 - ▶️ [Running Guide](RUN.md)
 - 🐧 [Linux Guide](README_LINUX.md)
 - 📋 [Changes Summary](LINUX_MODIFICATIONS_SUMMARY.md)

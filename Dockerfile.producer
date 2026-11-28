@@ -20,7 +20,7 @@ RUN pip install --no-cache-dir kafka-python influxdb-client
 COPY Producer/ ./Producer/
 
 # Copy entrypoint script
-COPY docker-entrypoint-producer.sh /entrypoint.sh
+COPY scripts/docker-entrypoint-producer.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
 
 # Create directory for output data
