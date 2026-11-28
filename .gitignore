@@ -38,3 +38,7 @@ Producer/*.json
 
 # 5. Local log files
 *.log
+
+# Spark & Log files
+spark_logs.txt
+*.log
