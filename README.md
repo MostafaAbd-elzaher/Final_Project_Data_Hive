@@ -141,7 +141,15 @@ Build a comprehensive and integrated system for:
 - 📈 **Grafana Dashboards** for visualization
 
 ---
-
+## Documentation
+- [Quick Start Guide (EN)](docs/QUICK_START_GUIDE.md) | [Quick Start Guide (AR)](docs/QUICK_START_AR.md)
+- [Setup & Installation](docs/SETUP.md) | [How to Run](docs/RUN.md)
+- [Docker Guide](docs/DOCKER_GUIDE.md)
+- [Star Schema & DBeaver Guide](docs/STAR_SCHEMA_DBEAVER_GUIDE.md)
+- [Dashboard Guide](docs/README_DASHBOARD.md)
+- [Linux Setup & Migration](docs/README_LINUX.md)
+- [Arabic README](docs/README_AR.md)
+- 
 ## 🚀 Quick Start
 
 ### Requirements
